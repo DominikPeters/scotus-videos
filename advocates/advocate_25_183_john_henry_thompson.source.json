@@ -1,0 +1,20 @@
+{
+  "identity_verified": true,
+  "name": "John Henry Thompson",
+  "docket": "25-183",
+  "source_url": "https://www.ajc.com/news/2026/01/meet-the-lawyer-defending-georgias-abortion-law-voting-rules-and-more/",
+  "identity_source_url": "https://law.georgia.gov/john-henry-thompson",
+  "kind": "photo",
+  "approval": "owner dashboard approval",
+  "recording": "2026-11-30-25-183-argument-1",
+  "source_sha256": "a87b0001c11a55c92328394994e453f416cb02be30a7bbbe307fa3c74f267049",
+  "crop": {
+    "method": "manual",
+    "x": 610,
+    "y": 0,
+    "size": 660,
+    "source_width": 1920,
+    "source_height": 1080
+  },
+  "sha256": "a9c098512993e1ee77c7e3739086f967222cfa9be367eb1534f87ecb4f44b93f"
+}
