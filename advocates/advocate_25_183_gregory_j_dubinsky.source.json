@@ -1,0 +1,28 @@
+{
+  "identity_verified": true,
+  "name": "Gregory J. Dubinsky",
+  "docket": "25-183",
+  "source_url": "https://www.lawdragon.com/lawyer-limelights/2025-09-03-inside-gregory-dubinsky-legal-war-room-trials-appeals-and-constitutional-battles",
+  "identity_source_url": "https://www.hsgllp.com/attorneys-Greg-Dubinsky",
+  "kind": "photo",
+  "approval": "owner dashboard approval",
+  "recording": "2026-11-30-25-183-argument-1",
+  "source_sha256": "b63b8808313c7f7e3c71378f27cf86ce5b697baca17cbdf147567c96305a870b",
+  "crop": {
+    "x": 43,
+    "y": 56,
+    "size": 713,
+    "source_width": 800,
+    "source_height": 1201,
+    "method": "codex-vision",
+    "model": "gpt-6.1-sol",
+    "preview_box": {
+      "x": 23,
+      "y": 30,
+      "size": 380
+    },
+    "preview_width": 426,
+    "preview_height": 640
+  },
+  "sha256": "f58f384af191dc4b4e52bce5c83892e51ce8aaea3ce857605e93a77321074d88"
+}
