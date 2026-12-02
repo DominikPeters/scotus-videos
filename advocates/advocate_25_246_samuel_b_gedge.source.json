@@ -1,0 +1,28 @@
+{
+  "identity_verified": true,
+  "name": "Samuel B. Gedge",
+  "docket": "25-246",
+  "source_url": "https://ij.org/staff/sam-gedge/",
+  "identity_source_url": "https://ij.org/staff/sam-gedge/",
+  "kind": "photo",
+  "approval": "owner dashboard approval",
+  "recording": "2026-12-01-25-246-argument-1",
+  "source_sha256": "430517f54e3d2a4d2b458d80d228f12c666298b7139d09cad6384c8e0cbf825b",
+  "crop": {
+    "x": 83,
+    "y": 128,
+    "size": 1472,
+    "source_width": 1638,
+    "source_height": 2048,
+    "method": "codex-vision",
+    "model": "gpt-6.1-sol",
+    "preview_box": {
+      "x": 26,
+      "y": 40,
+      "size": 460
+    },
+    "preview_width": 512,
+    "preview_height": 640
+  },
+  "sha256": "1dd9ee41aa599374cbf6cc78451f0c5ea3d69d42293c3b8f08f30bd3afec0df0"
+}
