@@ -1,0 +1,28 @@
+{
+  "identity_verified": true,
+  "name": "Danielle M. Lang",
+  "docket": "25-1017",
+  "source_url": "https://campaignlegal.org/staff/danielle-lang",
+  "identity_source_url": "https://campaignlegal.org/staff/danielle-lang",
+  "kind": "photo",
+  "approval": "owner dashboard approval",
+  "recording": "2026-12-08-25-1017-argument-1",
+  "source_sha256": "e619d53bd71c702229861b13e8f38cc3226588a19d1cad1544c6a27388cca4e0",
+  "crop": {
+    "x": 10,
+    "y": 20,
+    "size": 280,
+    "source_width": 300,
+    "source_height": 400,
+    "method": "codex-vision",
+    "model": "gpt-6.1-sol",
+    "preview_box": {
+      "x": 10,
+      "y": 20,
+      "size": 280
+    },
+    "preview_width": 300,
+    "preview_height": 400
+  },
+  "sha256": "528cab8575bfb6c0fe8ae5ac54d8e5633fd53cc539cd802d6d2b63526f55bf8b"
+}
