@@ -11,6 +11,12 @@ class PodcastExportTests(unittest.TestCase):
         self.assertEqual(exported['term'],'2026');self.assertEqual(exported['audio']['sha256'],'a'*64)
         self.assertEqual(exported['sections'][0]['turns'][1]['start'],2)
         self.assertNotIn('uri',exported['audio']);self.assertNotIn('private_note',exported['sections'][0]['turns'][0]['speaker'])
+        transcript['paragraphs'][0]['section']='BEGINNING'
+        merged=recording_export(job,transcript)
+        self.assertEqual(merged,exported)
+        transcript['paragraphs'][0]['section']='UNATTRIBUTED'
+        with self.assertRaisesRegex(ValueError,'no advocate'):recording_export(job,transcript)
+        transcript['paragraphs'][0]['section']='BEGINNING'
         transcript['paragraphs'][1]['speaker']='justice'
         with self.assertRaisesRegex(ValueError,'no advocate'):recording_export(job,transcript)
 

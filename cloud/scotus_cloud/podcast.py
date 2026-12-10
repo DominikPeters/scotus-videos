@@ -23,7 +23,16 @@ def recording_export(job,transcript):
         if not section['turns'] or section['turns'][-1]['source_turn']!=p['turn']:
             section['turns'].append({'source_turn':p['turn'],'start':start,'stop':stop,'speaker':person,'text_blocks':[]})
         turn=section['turns'][-1];turn['text_blocks'].append({'start':0 if i==0 else start,'stop':stop,'text':p['text']});turn['stop']=stop;section['stop']=stop
-    if not sections or any(not any(t['speaker']['kind']=='advocate' for t in s['turns']) for s in sections):
+    def has_advocate(section):
+        return any(turn['speaker']['kind']=='advocate' for turn in section['turns'])
+
+    if (len(sections)>1 and sections[0]['source_section']=='BEGINNING'
+            and not has_advocate(sections[0]) and has_advocate(sections[1])):
+        # Keep the Chief Justice's opening in the first argument chapter.
+        opening=sections.pop(0)
+        sections[0]['start']=opening['start']
+        sections[0]['turns'][:0]=opening['turns']
+    if not sections or any(not has_advocate(section) for section in sections):
         raise ValueError('Argument section has no advocate; resolve transcript attribution before export')
     date=datetime.fromisoformat(job['argument_date']);term=str(date.year-(date.month<10))
     return {'schema_version':1,'recording_id':job['id'],'term':term,'docket':job['docket'],
