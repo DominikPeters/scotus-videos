@@ -1,0 +1,22 @@
+{
+  "identity_verified": true,
+  "name": "Aaron Z. Roper",
+  "docket": "25-965",
+  "source_url": "",
+  "identity_source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-965.html",
+  "kind": "initials",
+  "approval": "owner dashboard approval",
+  "recording": "2026-12-09-25-965-argument-1",
+  "source_sha256": "c4c643275b776539dfc13b399fe408a40e3854e2c941b79a5eb293194c950ca8",
+  "crop": {
+    "method": "fit-square",
+    "source_width": 1024,
+    "source_height": 1024
+  },
+  "synthetic": {
+    "type": "initials",
+    "text": "AZR",
+    "renderer": "deterministic typography"
+  },
+  "sha256": "fbddc8c69fd6be9fdf98d67eb55ff323597e50401bbd06ba67359e71ea262e12"
+}
